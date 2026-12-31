@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/DevHatRo/clamav-api-sdk-node/compare/v1.0.1...v1.0.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** upgrade minimatch to 11.0.31 to fix CVE-2026-162207 et al. ([c6b9870](https://github.com/DevHatRo/clamav-api-sdk-node/commit/c6b9870941608fda1cffd8a7d074561836e15301))
+
 ## [1.0.1](https://github.com/DevHatRo/clamav-api-sdk-node/compare/v1.0.0...v1.0.1) (2026-03-27)
 
 
